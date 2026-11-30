@@ -128,7 +128,7 @@
 			<groupId>org.springdoc</groupId>
 			<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
 			<!-- 3.x is the line built for Spring Boot 4 / Spring Framework 7 (2.x targets Boot 3). Verified by OpenApiDocsTest. -->
-			<version>3.2.0</version>
+			<version>3.2.1</version>
 		</dependency>
 
 		<!-- Rate Limiting -->
